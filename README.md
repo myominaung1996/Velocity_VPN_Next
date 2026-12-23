@@ -1,48 +1,39 @@
-# Velocity VPN - Secure & High-Performance V2Ray Tunnel
-Velocity VPN is a professional-grade tunneling tool for Android, built with Kotlin and Jetpack Compose. It is designed to protect your digital privacy and provide a secure internet connection using industry-standard V2Ray protocols.
-<img width="486" height="648" alt="1" src="https://github.com/user-attachments/assets/92bc74a2-8db6-4997-8467-e4aedca59a6f" />
+# Velocity VPN Next
 
+![Velocity VPN Next](Velocity-VPN-Next-Poster-1920x1080.png)
 
-## 🌟 Key Features
+Velocity VPN Next is a Flutter-based VPN client for Windows, Android and macOS. It brings sing-box/libbox and Xray together in one interface for managing configurations, selecting servers and monitoring connections.
 
-* 🚀 **Multi-Protocol Engine:** Supports VLess, VMess, Trojan, and WireGuard for maximum compatibility and speed.
-* 🛡️ **Military-Grade Encryption:** Secure your network traffic from hackers and third-party tracking.
-* 🚫 **Strict No-Logs Policy:** We do not collect, monitor, or store any of your browsing activities or traffic logs.
-* 🛑 **Kill Switch:** Automatically blocks all internet traffic if the VPN connection drops, preventing data leaks.
-* 🔀 **Split Tunneling:** Choose which apps use the VPN and which bypass it for local network access.
-* ⚡ **Real-time Monitoring:** View live download/upload speeds and data usage directly in your status bar.
-* 🎨 **Modern UI:** Built with Material 3, supporting Dark Mode and Dynamic Color (Material You).
-* 🇲🇲 **Burmese Language:** Fully localized for Myanmar users.
+Bring your own compatible VPN configuration or subscription. VPN servers and subscription services are not included.
 
-## 📥 Download & Installation
+## Screenshots
 
-You can download the latest version from the **[Releases](https://github.com/myominaung1996/Velocity-VPN-Android/releases)** section.
+| Home | Configs | Settings |
+| :---: | :---: | :---: |
+| ![Home](01-Home.png) | ![Configs](02-Configs.png) | ![Settings](03-Settings.png) |
 
-**How to choose the right APK:**
-* **Universal APK:** Works on all Android devices (Largest size).
-* **arm64-v8a:** Best for modern Android smartphones (Recommended).
-* **armeabi-v7a:** For older Android devices
-* 
-* **Install ပြုလုပ်နည်း**.
-* ၁။ဒေါင်းလုဒ်ပြီးသွားလျှင် ဖိုင်ကို နှိပ်ပါ။
-* ၂။ အကယ်၍ Settings ထဲတွင် Unknown Sources ကို ခွင့်ပြုရန် ပေါ်လာပါက Allow လုပ်ပေးပါ။
-* ၃။ထိုနောက် Install ကို နှိပ်ပြီး App ကို စတင်အသုံးပြုနိုင်ပါသည်။
+## Features
 
-## 🇲🇲 မြန်မာဘာသာဖြင့် အနှစ်ချုပ်
-Velocity VPN သည် သင်၏ အင်တာနက်အသုံးပြုမှုများကို လုံခြုံစိတ်ချရစေရန်နှင့် Privacy ကို အပြည့်အဝကာကွယ်ပေးရန် ဒီဇိုင်းထုတ်ထားသော application ဖြစ်ပါသည်။ V2Ray Kernel ကို အသုံးပြုထားသဖြင့် မြန်ဆန်ပြီး ပိတ်ဆို့ထားသော network များကို အလွယ်တကူ ကျော်ဖြတ်နိုင်ပါသည်။
+Import individual configuration links or HTTPS subscription URLs, scan QR codes on supported platforms, search configurations, select servers and test latency. Compatible configurations can use automatic engine selection.
 
----
+Monitor connection status, session duration and traffic; reconnect automatically; configure DNS and IPv6; and use per-app split tunneling on Android. The interface offers light and dark themes and English and Myanmar languages.
 
-## 🔒 Privacy Policy
+Configuration formats include VLESS, VMess, Trojan, Shadowsocks, WireGuard and Hysteria2. Compatibility depends on the platform, engine, transport and server configuration; importing a configuration does not guarantee a connection.
 
-Your privacy is our priority. Read our full Privacy Policy here: [Privacy Policy Link](https://myominaung1996.github.io/velocity-vpn-privacy/)
+## Platforms and installation
 
-## ⚠️ Disclaimer
+Builds include a Windows x64 installer, an Android 8.0+ arm64-v8a APK, and a macOS 12+ universal DMG for Intel and Apple Silicon (preview). Features vary by platform. Linux is unverified, iOS is incomplete, and web VPN tunneling is unsupported.
 
-This app is provided for educational and security purposes. Please use it responsibly and in accordance with your local laws and regulations.
+Download the appropriate build from [GitHub Releases](https://github.com/myominaung1996/Velocity_VPN_Next/releases). Install and open the app, import a compatible configuration or subscription in Configs, select a server and connect. Approve the platform's VPN permission request when prompted.
 
-## 📞 Support
+The Windows installer is not Authenticode-signed. The macOS build is a preview; check release notes for its current status. Update checks are available in version 1.1.2 and later.
 
-* **Developer:** Mr.YT
-* **Telegram:** [Join our Channel](https://t.me/velocityvpn96)
-* **Email:** myominaung.3.10.1996@gmail.com
+## Privacy and support
+
+[Privacy policy](https://myominaung1996.github.io/velocity-vpn-privacy/) | [Telegram](https://t.me/velocityvpn96) | Email: myominaung.3.10.1996@gmail.com
+
+Developer: Mr.YT
+
+## မြန်မာဘာသာ အကျဉ်းချုပ်
+
+Velocity VPN Next သည် မိမိ၏ VPN configuration သို့မဟုတ် subscription ကို ထည့်သွင်းပြီး server ရွေးချယ်ကာ ချိတ်ဆက်အသုံးပြုနိုင်သော VPN client ဖြစ်သည်။ VPN server သို့မဟုတ် subscription မပါဝင်ပါ။
